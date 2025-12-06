@@ -1278,3 +1278,5 @@ function searchPets(query) {
         card.style.display = text.includes(query) ? '' : 'none';
     });
 }
+
+// this is working
