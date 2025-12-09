@@ -52,7 +52,7 @@ require_once 'check_session.php';
         <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <div class="sidebar-logo">
-                    <i class="fas fa-shield-dog"></i>
+                    <i class="fa-solid fa-paw fa-rotate-by" style="color: #0b59e0; --fa-rotate-angle: 35deg;"></i>
                 </div>
                 <span class="sidebar-brand"></span>
             </div>
@@ -123,13 +123,13 @@ require_once 'check_session.php';
                         <i class="fas fa-bell"></i>
                         <span class="notification-badge">3</span>
                     </button>
-                    <div class="header-profile">
+                    <!-- <div class="header-profile">
                         <img src="https://ui-avatars.com/api/?name=<?php echo urlencode($_SESSION['user_name'] ?? 'User'); ?>&background=6366f1&color=fff&size=100" alt="Profile" id="userAvatar">
                         <div class="profile-info">
                             <span class="profile-name"><?php echo htmlspecialchars($_SESSION['user_name'] ?? 'User'); ?></span>
                             <span class="profile-role">Pet Owner</span>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
             </header>
 
@@ -184,7 +184,7 @@ require_once 'check_session.php';
 
                 <div class="stat-card-modern purple">
                     <div class="stat-icon-modern">
-                        <i class="fas fa-exclamation-triangle"></i>
+                        <i class="fa-solid fa-triangle-exclamation" style="color: #ff0000;"></i>
                     </div>
                     <div class="stat-info">
                         <h2 class="stat-value">0</h2>
@@ -665,16 +665,16 @@ require_once 'check_session.php';
                     <div class="form-group">
   <label for="incidentLocation">
     <i class="fas fa-location-dot"></i>
-    Barangay
+    Street
   </label>
   <select id="incidentLocation" name="location" required>
-    <option value="">Select barangay</option>
+    <option value="">Select street</option>
     <!-- Replace these with your real barangay list -->
-    <option value="Barangay 1">Barangay 1</option>
-    <option value="Barangay 2">Barangay 2</option>
-    <option value="Barangay 3">Barangay 3</option>
-    <option value="Barangay 4">Barangay 4</option>
-    <option value="Barangay 5">Barangay 5</option>
+    <option value="Barangay 1">Street 1</option>
+    <option value="Barangay 2">Street 2</option>
+    <option value="Barangay 3">Street 3</option>
+    <option value="Barangay 4">Street 4</option>
+    <option value="Barangay 5">Street 5</option>
   </select>
   <span class="form-hint">Only official barangays are allowed as locations.</span>
 </div>
